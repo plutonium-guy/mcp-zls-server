@@ -35,14 +35,14 @@
     "ai"
   ],
   "license": "MIT",
-  "author": "amiyamandal-dev",
-  "homepage": "https://github.com/amiyamandal-dev/mcp-zls-server#readme",
+  "author": "plutonium-guy",
+  "homepage": "https://github.com/plutonium-guy/mcp-zls-server#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amiyamandal-dev/mcp-zls-server.git"
+    "url": "git+https://github.com/plutonium-guy/mcp-zls-server.git"
   },
   "bugs": {
-    "url": "https://github.com/amiyamandal-dev/mcp-zls-server/issues"
+    "url": "https://github.com/plutonium-guy/mcp-zls-server/issues"
   },
   "publishConfig": {
     "access": "public"

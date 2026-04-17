@@ -440,4 +440,4 @@ Yes, via `didOpen` on first touch. This server does not currently watch files fo
 
 MIT. See [LICENSE](./LICENSE).
 
-Built as a companion to [ZLS](https://github.com/zigtools/zls). Bug reports and PRs welcome at [amiyamandal-dev/mcp-zls-server](https://github.com/amiyamandal-dev/mcp-zls-server/issues).
+Built as a companion to [ZLS](https://github.com/zigtools/zls). Bug reports and PRs welcome at [plutonium-guy/mcp-zls-server](https://github.com/plutonium-guy/mcp-zls-server/issues).
